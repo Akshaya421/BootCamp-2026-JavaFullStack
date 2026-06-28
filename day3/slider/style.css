@@ -1,0 +1,32 @@
+#container{
+    position: relative;
+    width: 600px;
+    height: 400px;
+    margin: auto;
+   
+}
+
+.mySlides{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.btn{
+    position: absolute;
+    z-index: 999;
+    height:60px;
+    width:60px;
+    background-color:#000;
+    color:#FFF;
+    font-size:30px;
+    font-weight:bold;
+    top:200px;
+}
+
+#btn2{
+    position: absolute;
+    right:0px;
+}

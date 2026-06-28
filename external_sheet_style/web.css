@@ -1,0 +1,44 @@
+body{
+
+  background-image:url("background.jpeg");
+  background-repeat:no-repeat;
+  background-size:cover;
+  background-attachment:fixed;
+    color:blue;
+}
+ul{
+    list-style-type:none;
+   
+}
+li{
+    float:left;
+    
+}
+
+a{ 
+    text-decoration:none;
+    font-size:30px;
+    color:#FFFFFF;
+    background:linear-gradient(#5DA6E1,#185282);
+    display:block;
+    padding:8px;
+    font-weight:bold;
+    text-align:center;
+    line-height:36px;
+    
+   
+}
+a:hover
+{
+font-size:30px;
+background:linear-gradient(#64D86A,#1D7521);
+}
+h1{
+    
+    clear:both;
+    padding:20px;
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+    color:#FF0000;
+}
